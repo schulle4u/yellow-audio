@@ -1,4 +1,4 @@
-# Audio 0.9.1
+# Audio 1.0.0
 
 HTML5-Audio-Player. Entwickelt von steffen Schultz.
 
@@ -58,9 +58,3 @@ Die folgenden Einstellungen können in der Datei `system/extensions/yellow-syste
 `AudioDownload` = Zeige einen Download-Link für Audiodateien, 1 oder 0  
 `AudioUrlPrefix` = URL-Präfix für Audiodateien auf einem CDN  
 `AudioStyle` = CSS-Klasse für den Player  
-
-## Danksagung
-
-Vielen Dank an die Datenstrom-Yellow-Gemeinschaft für Hilfe und Feedback!
-
-Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).
