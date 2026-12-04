@@ -1,4 +1,4 @@
-# Audio 1.0.0
+# Audio 1.0.1
 
 HTML5-Audio-Player. Entwickelt von steffen Schultz.
 
@@ -15,6 +15,7 @@ Erstelle eine `[audio]`-Abkürzung.
 Die folgenden Argumente sind verfügbar, mit Ausnahme des ersten Arguments sind alle Angaben optional:
 
 `Url` = URL zur Audiodatei, z. B. OGG oder MP3  
+`Caption` = Eine kurze Beschreibung des Audioinhalts  
 `Download` = Zeige einen Download-Link für die Audiodatei, 1 oder 0  
 `Style` = CSS-Klasse für den Player 
 
@@ -30,11 +31,11 @@ Eine einzelne Audiodatei einbetten:
 
 Eine einzelne Audiodatei einbetten, Stil anpassen:
 
-    [audio /media/downloads/episode-47.mp3 - right]
+    [audio /media/downloads/episode-47.mp3 - - right]
 
 Audiodatei von einer externen URL abrufen und Downloads erlauben: 
 
-    [audio http://wolke.robbenradio.de/podcasts/rt033_yellow.mp3 1]
+    [audio https://wolke.robbenradio.de/podcasts/rt033_yellow.mp3 "Podcastepisode über Yellow" 1]
 
 Inhaltsdatei mit einer Liste abspielbarer Dateien:
 

@@ -1,4 +1,4 @@
-# Audio 1.0.0
+# Audio 1.0.1
 
 HTML5 audio player. Developed by Steffen Schultz
 
@@ -15,6 +15,7 @@ Create an `[audio]` shortcut.
 The following arguments are available, all but the first argument are optional:
 
 `Url` = URL of audio file, e.g. OGG or MP3  
+`Caption` = A short description for the audio content  
 `Download` = show download link for audio file, 1 or 0  
 `Style` = CSS class of player 
 
@@ -30,11 +31,11 @@ Embedding a single audio track:
 
 Embedding a single audio track, different style:
 
-    [audio /media/downloads/episode-47.mp3 - right]
+    [audio /media/downloads/episode-47.mp3 - - right]
 
 Embedding a track from an external URL and allow downloading:
 
-    [audio http://wolke.robbenradio.de/podcasts/rt033_yellow.mp3 1]
+    [audio https://wolke.robbenradio.de/podcasts/rt033_yellow.mp3 "Podcast episode about Yellow" 1]
 
 Content file with list of playable audio links:
 
