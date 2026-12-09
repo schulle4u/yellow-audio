@@ -1,6 +1,6 @@
 # Audio 1.0.1
 
-HTML5 audio player. Developed by Steffen Schultz
+HTML5 audio player. Extension for Yellow. Developed by Steffen Schultz
 
 <p align="center"><img src="screenshot.png" alt="Screenshot"></p>
 

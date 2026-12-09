@@ -1,6 +1,6 @@
 # Audio 1.0.1
 
-HTML5-Audio-Player. Entwickelt von steffen Schultz.
+HTML5-Audio-Player. Erweiterung für Yellow. Entwickelt von steffen Schultz.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto"></p>
 
