@@ -1,4 +1,4 @@
-# Audio 1.0.1
+# Audio 1.0.2
 
 HTML5 audio player. Extension for Yellow. Developed by Steffen Schultz.
 
@@ -19,10 +19,6 @@ The following arguments are available, all but the first argument are optional:
 `Download` = show download link for audio file, 1 or 0  
 `Style` = CSS class of player 
 
-## How to use audio links
-
-Create a notice block using an `audiolist` class. Every link inside the block will be treated as audio link, and basic playback controls are available. 
-
 ## Examples
 
 Embedding a single audio track:
@@ -36,21 +32,6 @@ Embedding a single audio track, different style:
 Embedding a track from an external URL and allow downloading:
 
     [audio https://wolke.robbenradio.de/podcasts/rt033_yellow.mp3 "Podcast episode about Yellow" 1]
-
-Content file with list of playable audio links:
-
-~~~
----
-Title: Audio page
----
-Here is a list of audio files, just click on any of the links to play them. To download a file, right-click and save as. 
-
-! {.audiolist}
-! * [File 1](/media/downloads/file1.mp3)
-! * [File 2](/media/downloads/file2.mp3)
-! * [External file](http://wolke.robbenradio.de/podcasts/rt033_yellow.mp3)
-! * [Radio Stream](https://stream.powerradio4u.de:8000/p4u.mp3)
-~~~
 
 ## Settings
 
